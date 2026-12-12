@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.control.ToolBar?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.TreeView?>
+
+<BorderPane xmlns:fx="http://javafx.com/fxml" fx:controller="ist.analyzr.AppController">
+    <top>
+        <ToolBar>
+            <Button text="Выбрать каталог" onAction="#onChooseDir" />
+        </ToolBar>
+    </top>
+    <center>
+        <TreeView fx:id="fileTreeView" />
+    </center>
+</BorderPane>

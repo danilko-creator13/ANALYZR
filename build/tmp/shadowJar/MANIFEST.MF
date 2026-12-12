@@ -1,0 +1,4 @@
+Manifest-Version: 1.0
+Main-Class: ist.analyzr.AppLauncher
+Module-Name: ist.analyzr
+
